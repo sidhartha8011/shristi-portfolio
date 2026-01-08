@@ -1,7 +1,7 @@
 import Breadcrumb from "@/components/Breadcrumb";
 import Counter from "@/components/Counter";
 import Header from "@/layouts/Header";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 import { menus } from "@/utility/data";
 
 const page = () => {
@@ -64,7 +64,7 @@ const page = () => {
   ];
 
   return (
-    <NathanLayout bodyClass="home-7" darkMode={false}>
+    <ShristiLayout bodyClass="home-7" darkMode={false}>
       <div className="section-dark no-bottom no-top" id="content">
         <div id="top" />
         <section className="p-4">
@@ -116,7 +116,7 @@ const page = () => {
                     </div>
                     <div className="d-inline fw-600">
                       <i className="icofont-envelope me-2" />
-                      +contact@iamnathan.com
+                      +contact@iamshristi.com
                     </div>
                   </div>
                 </div>
@@ -160,7 +160,7 @@ const page = () => {
                   <div className="row">
                     <div className="col-lg-6">
                       <p>
-                        Hi there! I'm Nathan, a web designer with a passion for
+                        Hi there! I'm Shristi, a web designer with a passion for
                         creating exceptional digital experiences. With over 15
                         years in the industry, I have skills in designing
                         websites that are not only visually appealing but also
@@ -284,7 +284,7 @@ const page = () => {
           </div>
         </section>
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 export default page;

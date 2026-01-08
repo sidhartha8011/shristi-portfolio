@@ -1,10 +1,10 @@
 import FitParentTitle from "@/components/FitParentTitle";
 import Header from "@/layouts/Header";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 import { menus, rootElements } from "@/utility/data";
 const page = () => {
   return (
-    <NathanLayout
+    <ShristiLayout
       rootElements={rootElements.home2}
       bodyClass="light"
       darkMode={false}
@@ -112,7 +112,7 @@ const page = () => {
           </div>
         </section>
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 export default page;

@@ -15,19 +15,16 @@ const Footer = ({ footerShape = false }) => {
               <div className="d-menu-1 wow" data-wow-delay=".3s">
                 <ul>
                   <li>
-                    <a href="#">Facebook</a>
+                    <a href="#">Behance</a>
                   </li>
                   <li>
-                    <a href="#">Twitter</a>
-                  </li>
-                  <li>
-                    <a href="#">Instagram</a>
+                    <a href="#">LinkedIn</a>
                   </li>
                 </ul>
                 <p className="no-bottom">
-                  All Right Reserved
+                  shristimittal26@gmail.com
                   <br />
-                  Template By Designesia
+                  +91 91110 70564
                 </p>
               </div>
             </div>
@@ -40,6 +37,9 @@ const Footer = ({ footerShape = false }) => {
                   Let's Talk
                 </h2>
               </a>
+              <p className="pe-3">
+                Ready to deliver seamless, user-centered digital experiences?
+              </p>
             </div>
           </div>
         </div>

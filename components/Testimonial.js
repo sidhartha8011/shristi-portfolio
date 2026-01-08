@@ -28,7 +28,7 @@ const Testimonial = () => {
                     </div>
                     <p>
                       "Our e-commerce website needed a complete overhaul, and
-                      Nathan delivered beyond our expectations. The new design
+                      Shristi delivered beyond our expectations. The new design
                       is visually stunning and incredibly user-friendly."
                     </p>
                   </blockquote>
@@ -48,7 +48,7 @@ const Testimonial = () => {
                       </div>
                     </div>
                     <p>
-                      "Nathan helped me design a personal portfolio website that
+                      "Shristi helped me design a personal portfolio website that
                       truly highlights my work as a photographer. The site is
                       clean, modern, and visually appealing – exactly what I
                       wanted."
@@ -93,7 +93,7 @@ const Testimonial = () => {
                       </div>
                     </div>
                     <p>
-                      "Nathan was very responsive to our needs. We’ve received
+                      "Shristi was very responsive to our needs. We've received
                       numerous compliments on the new design. Thank you for
                       helping us take our online presence to the next level!"
                     </p>
@@ -136,7 +136,7 @@ const Testimonial = () => {
                       </div>
                     </div>
                     <p>
-                      "Nathan created an amazing site that highlights my
+                      "Shristi created an amazing site that highlights my
                       services, client testimonials, and success stories. The
                       booking system is user-friendly, and the design is clean
                       and professional."

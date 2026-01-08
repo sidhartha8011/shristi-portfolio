@@ -1,9 +1,9 @@
 "use client";
-import { nathanUtility } from "@/utility";
+import { shristiUtility } from "@/utility";
 import { Fragment, useEffect } from "react";
 const ScrollToTop = ({ darkMode = true }) => {
   useEffect(() => {
-    nathanUtility.backToTop();
+    shristiUtility.backToTop();
   }, []);
   return (
     <Fragment>

@@ -2,7 +2,7 @@
   "lockfileVersion": 1,
   "workspaces": {
     "": {
-      "name": "nathan-react",
+      "name": "shristi-react",
       "dependencies": {
         "jarallax": "^2.2.1",
         "next": "14.2.13",

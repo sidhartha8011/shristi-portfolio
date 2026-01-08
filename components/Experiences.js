@@ -3,19 +3,19 @@ const Experiences = ({
   color = "color-1",
   experiencesData = [
     {
-      period: "2022 – Present",
-      title: "Lead Website Designer",
+      period: "2023 – Present",
+      title: "Design Engineer",
+      company: "NewSpace R&T",
+    },
+    {
+      period: "2021 - 2023",
+      title: "Product Designer",
+      company: "Freelance (Fintech & Hospitality)",
+    },
+    {
+      period: "2019 - 2021",
+      title: "UI/UX Designer",
       company: "Tech Solutions Inc",
-    },
-    {
-      period: "2018 - 2022",
-      title: "Mid-Level Website Designer",
-      company: "Creativo Web Agency",
-    },
-    {
-      period: "2016 - 2018",
-      title: "Junior Website Designer",
-      company: "Rocket Web Services",
     },
   ],
 }) => {

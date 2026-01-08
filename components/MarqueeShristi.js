@@ -1,15 +1,14 @@
 import Marquee from "react-fast-marquee";
 
-const MarqueeNathan = ({
+const MarqueeShristi = ({
   textColor = "light",
   variant = "default",
   marqueeData = [
-    { id: 1, text: "CUSTOM WEBSITE DESIGN", stroke: false },
-    { id: 2, text: "E-COMMERCE WEBSITE", stroke: true },
-    { id: 3, text: "LANDING PAGE DESIGN", stroke: false },
-    { id: 4, text: "FRONT-END DEVELOPMENT", stroke: true },
-    { id: 5, text: "BACK-END DEVELOPMENT", stroke: false },
-    { id: 6, text: "CONTENT MANAGEMENT SYSTEM", stroke: true },
+    { id: 1, text: "USER-CENTERED DESIGN", stroke: false },
+    { id: 2, text: "AEROSPACE SYMBOLOGY", stroke: true },
+    { id: 3, text: "RAPID PROTOTYPING", stroke: false },
+    { id: 4, text: "DATA VISUALIZATION", stroke: true },
+    { id: 5, text: "STRATEGIC UX", stroke: false },
   ],
 }) => {
   const isVariant2 = variant === "variant2";
@@ -41,9 +40,9 @@ const MarqueeNathan = ({
   );
 };
 
-export default MarqueeNathan;
+export default MarqueeShristi;
 
-export const MarqueeNathan2 = () => {
+export const MarqueeShristi2 = () => {
   return (
     <section className="bg-color text-dark no-top no-bottom">
       <div className="wow fadeInRight d-flex">
@@ -77,7 +76,7 @@ export const MarqueeNathan2 = () => {
   );
 };
 
-export const MarqueeNathan3 = () => {
+export const MarqueeShristi3 = () => {
   return (
     <div className="wow fadeInRight d-flex mt-20">
       <div className="de-marquee-list wow bg-color pt-2 pb-10 lh-1 text-dark text-uppercase fs-60 fw-600 xs-hide">
@@ -109,3 +108,4 @@ export const MarqueeNathan3 = () => {
     </div>
   );
 };
+

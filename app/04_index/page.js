@@ -1,11 +1,11 @@
 import { About2 } from "@/components/About";
 import { Blog2 } from "@/components/Blog";
 import FitParentTitle from "@/components/FitParentTitle";
-import MarqueeNathan from "@/components/MarqueeNathan";
+import MarqueeShristi from "@/components/MarqueeShristi";
 import { Services2 } from "@/components/Services";
 import { Works2 } from "@/components/Works";
 import Header from "@/layouts/Header";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 import { menus, rootElements } from "@/utility/data";
 const page = () => {
   const marqueeData = [
@@ -17,7 +17,7 @@ const page = () => {
     { id: 6, text: "Custom Photography", stroke: true },
   ];
   return (
-    <NathanLayout
+    <ShristiLayout
       bodyClass="home-4 dark-scheme"
       rootElements={rootElements.home4}
     >
@@ -95,11 +95,11 @@ const page = () => {
           <div className="de-gradient-edge-bottom dark" />
         </section>
         <Services2 />
-        <MarqueeNathan marqueeData={marqueeData} />
+        <MarqueeShristi marqueeData={marqueeData} />
         <Works2 />
         <Blog2 />
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 export default page;

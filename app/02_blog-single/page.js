@@ -1,5 +1,5 @@
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 const page = () => {
-  return <NathanLayout></NathanLayout>;
+  return <ShristiLayout></ShristiLayout>;
 };
 export default page;

@@ -1,7 +1,7 @@
 import BlogPost from "@/components/BlogPost";
 import FitParentTitle from "@/components/FitParentTitle";
 import Header from "@/layouts/Header";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 
 const Pagination = () => (
   <div className="col-lg-12 pt-3 text-center">
@@ -45,7 +45,7 @@ const Pagination = () => (
 
 const Page = () => {
   return (
-    <NathanLayout>
+    <ShristiLayout>
       <div className="section-dark no-bottom no-top" id="content">
         <div id="top" />
         <section className="no-top">
@@ -67,7 +67,7 @@ const Page = () => {
           </div>
         </section>
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 

@@ -1,6 +1,6 @@
 import Breadcrumb from "@/components/Breadcrumb";
 import Header from "@/layouts/Header";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 import { menus } from "@/utility/data";
 
 const page = () => {
@@ -63,7 +63,7 @@ const page = () => {
   ];
 
   return (
-    <NathanLayout bodyClass="home-6 dark-scheme">
+    <ShristiLayout bodyClass="home-6 dark-scheme">
       <div className="section-dark no-bottom no-top" id="content">
         <div id="top" />
         <section className="p-4">
@@ -124,7 +124,7 @@ const page = () => {
                   <div className="row">
                     <div className="col-lg-6">
                       <p>
-                        Hi there! I'm Nathan, a web designer with a passion for
+                        Hi there! I'm Shristi, a web designer with a passion for
                         creating exceptional digital experiences. With over 15
                         years in the industry, I have skills in designing
                         websites that are not only visually appealing but also
@@ -248,7 +248,7 @@ const page = () => {
           </div>
         </section>
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 export default page;

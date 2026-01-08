@@ -2,10 +2,10 @@ import Counter from "./Counter";
 
 const CounterSection = ({ color = "color" }) => {
   const counterData = [
-    { end: 8240, text: "Hours of Works" },
-    { end: 315, text: "Projects Done" },
-    { end: 250, text: "Satisfied Customers" },
-    { end: 32, text: "Awards Winning" },
+    { end: 4500, text: "Hours of Design" },
+    { end: 15, text: "Projects Delivered" },
+    { end: 30, text: "Efficiency Increased", suffix: "%" },
+    { end: 20, text: "Operational Boost", suffix: "%" },
   ];
 
   return (
@@ -17,7 +17,7 @@ const CounterSection = ({ color = "color" }) => {
             data-wow-delay={`${index * 0.2}s`}
           >
             <h3 className={`fs-48 mb-1 ${color}`}>
-              <Counter end={item.end} />
+              <Counter end={item.end} suffix={item.suffix} />
             </h3>
             <div className="fs-15">{item.text}</div>
           </div>

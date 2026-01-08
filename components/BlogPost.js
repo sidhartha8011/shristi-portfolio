@@ -8,41 +8,27 @@ const BlogPost = ({
   blogPosts = [
     {
       image: "1.webp",
-      tag: "Tips & Tricks",
+      tag: "CASE STUDY",
       date: "18 Mar 2024",
-      title: "Mastering Modern Web Design: Trends and Techniques for 2024",
+      title: "Designing for Defense: Reducing Cognitive Load in UAV Ops",
     },
     {
       image: "2.webp",
-      tag: "Tips & Tricks",
+      tag: "BETTINGATOR PROJECT",
       date: "18 Mar 2024",
-      title: "The Art of User Experience: Designing Websites That Delight",
+      title: "The Art of Dark Mode: UI Patterns for Sports Analytics",
     },
     {
       image: "3.webp",
-      tag: "Tips & Tricks",
+      tag: "BLOOMVEST PROJECT",
       date: "18 Mar 2024",
-      title:
-        "Responsive Design Best Practices: Making Your Website Mobile-Friendly",
+      title: "Building Trust in Fintech through Clean UI Modules",
     },
     {
       image: "4.webp",
-      tag: "Tips & Tricks",
+      tag: "JIA RESORT PROJECT",
       date: "18 Mar 2024",
-      title: "Typography in Web Design: Choosing Fonts That Make an Impact",
-    },
-    {
-      image: "5.webp",
-      tag: "Tips & Tricks",
-      date: "18 Mar 2024",
-      title:
-        "Web Design Mistakes to Avoid: Common Pitfalls and How to Fix Them",
-    },
-    {
-      image: "6.webp",
-      tag: "Tips & Tricks",
-      date: "18 Mar 2024",
-      title: "Creating Accessible Websites: Why Inclusive Design Matters",
+      title: "Eco-Conscious Digital Design: Using Earthy Palettes",
     },
   ],
   imgBaseUrl = "images/blog/",
@@ -65,17 +51,15 @@ const BlogPost = ({
               <div className="mb-2">
                 <div className="d-inline fs-14 fw-bold me-3">
                   <i
-                    className={`icofont-tag ${
-                      dark ? "text-white" : ""
-                    } ${color} me-2`}
+                    className={`icofont-tag ${dark ? "text-white" : ""
+                      } ${color} me-2`}
                   />
                   {post.tag}
                 </div>
                 <div className="d-inline fs-14 fw-600">
                   <i
-                    className={`icofont-ui-calendar ${
-                      dark ? "text-white" : ""
-                    } ${color} me-2`}
+                    className={`icofont-ui-calendar ${dark ? "text-white" : ""
+                      } ${color} me-2`}
                   />
                   {post.date}
                 </div>

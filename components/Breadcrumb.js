@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 
 const Breadcrumb = ({
-  title = "Nathan<br>Alexander",
+  title = "Shristi<br>Alexander",
   subtitle = "Available for Work",
   style = 1,
 }) => {

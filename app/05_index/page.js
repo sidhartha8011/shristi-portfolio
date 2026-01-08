@@ -2,16 +2,16 @@
 import { About3 } from "@/components/About";
 import { ContactForm1 } from "@/components/ContactForm";
 import FitParentTitle from "@/components/FitParentTitle";
-import { MarqueeNathan2 } from "@/components/MarqueeNathan";
+import { MarqueeShristi2 } from "@/components/MarqueeShristi";
 import SectionWhy from "@/components/SectionWhy";
 import ServiceSlider from "@/components/ServiceSlider";
 import TestimonialSlider from "@/components/TestimonialSlider";
 import Header from "@/layouts/Header";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 import { menus, rootElements } from "@/utility/data";
 const page = () => {
   return (
-    <NathanLayout
+    <ShristiLayout
       rootElements={rootElements.home5}
       darkMode={true}
       bodyClass="home-5 dark-scheme"
@@ -88,7 +88,7 @@ const page = () => {
           <div className="de-gradient-edge-top dark" />
           <div className="de-gradient-edge-bottom dark" />
         </section>
-        <MarqueeNathan2 />
+        <MarqueeShristi2 />
         <section id="section-testimonial">
           <div className="container">
             <div className="row g-4 mb-2 align-items-center">
@@ -224,7 +224,7 @@ const page = () => {
           </div>
         </section>
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 export default page;

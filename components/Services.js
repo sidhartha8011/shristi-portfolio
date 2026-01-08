@@ -2,28 +2,28 @@ const Services = ({ variant = "default" }) => {
   const servicesData = {
     default: [
       {
-        title: "Custom Website Design",
-        desc: "Tailored websites to match your brand's unique identity and goals.",
+        title: "Mission-Critical UI",
+        desc: "Designing complex control interfaces for aerospace, defense, and UAV operations with a focus on real-time data visualization.",
       },
       {
-        title: "E-commerce Website",
-        desc: "Creating user-friendly online stores with secure payment gateways.",
+        title: "Web & Mobile App Design",
+        desc: "Creating responsive, component-based layouts for fintech, sports analytics, and hospitality platforms.",
       },
       {
-        title: "Landing Page Design",
-        desc: "High-conversion landing pages for specific marketing campaigns.",
+        title: "User Research & Testing",
+        desc: "Conducting usability testing and stakeholder interviews to reduce task completion time and drive data-driven decisions.",
       },
       {
-        title: "Front-end Development",
-        desc: "Implementing designs with clean and efficient code using HTML, CSS, JS.",
+        title: "Design Systems",
+        desc: "Building scalable design libraries and ensuring brand consistency across multiple platforms and cross-functional teams.",
       },
       {
-        title: "Back-end Development",
-        desc: "Building robust back-end systems using technologies like PHP and databases.",
+        title: "Wireframing & Prototyping",
+        desc: "Developing interactive wireframes to accelerate feedback loops and reduce design-to-development time by 15%.",
       },
       {
-        title: "Content Management System",
-        desc: "Integrating and customizing CMS platforms for easy content management.",
+        title: "3D & Visual Design",
+        desc: "Enhancing user engagement through immersive visuals using Blender, Sketchbook, and Adobe After Effects.",
       },
     ],
     variant2: [

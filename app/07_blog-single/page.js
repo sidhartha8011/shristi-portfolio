@@ -1,10 +1,10 @@
 import Breadcrumb from "@/components/Breadcrumb";
 import Header from "@/layouts/Header";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 import { menus } from "@/utility/data";
 const page = () => {
   return (
-    <NathanLayout bodyClass="home-7" darkMode={false}>
+    <ShristiLayout bodyClass="home-7" darkMode={false}>
       <div className="section-dark no-bottom no-top" id="content">
         <div id="top" />
         <section className="p-4">
@@ -273,7 +273,7 @@ const page = () => {
           </div>
         </section>
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 export default page;

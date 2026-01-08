@@ -1,4 +1,4 @@
-export const nathanUtility = {
+export const shristiUtility = {
   scrollAnimation() {
     /* This code snippet is checking if the `window` object is defined in the current environment. If
     it is defined, it assigns the `require("wowjs")` module to `window.WOW`. Then it initializes the

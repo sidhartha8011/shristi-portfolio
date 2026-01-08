@@ -6,10 +6,10 @@ const AvailableForWork = ({ variant = "default" }) => {
 
   const content = {
     default: {
-      subtitle: "Available for Work",
-      title: "A Website Designer from New York",
+      subtitle: "AVAILABLE FOR FREELANCE & FULL-TIME",
+      title: "A UI/UX DESIGNER FROM BANGALORE",
       description:
-        "My journey into web design started with a love for both art and technology, which led me to pursue a career where I could blend these interests seamlessly.",
+        "My journey into design started with a Bachelor of Visual Arts, leading me to craft mission-critical interfaces for aerospace and intuitive digital experiences for global brands.",
       aboutLink: "/about",
       imageSrc: "images/misc/1.webp",
       counterColor: "color",

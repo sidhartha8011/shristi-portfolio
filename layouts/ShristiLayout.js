@@ -2,10 +2,10 @@
 import EmbedPopup from "@/components/popup/EmbedPopup";
 import ImageView from "@/components/popup/ImageView";
 import ScrollToTop from "@/components/ScrollToTop";
-import { nathanUtility } from "@/utility";
+import { shristiUtility } from "@/utility";
 import { Fragment, useEffect } from "react";
 import Footer from "./Footer";
-const NathanLayout = ({
+const ShristiLayout = ({
   children,
   bodyClass = "dark-scheme",
   rootElements = {
@@ -20,11 +20,11 @@ const NathanLayout = ({
   noScroll = false,
 }) => {
   useEffect(() => {
-    nathanUtility.scrollAnimation();
-    nathanUtility.shuffleText();
-    nathanUtility.jarallax();
-    nathanUtility.fitText();
-    nathanUtility.progressBar();
+    shristiUtility.scrollAnimation();
+    shristiUtility.shuffleText();
+    shristiUtility.jarallax();
+    shristiUtility.fitText();
+    shristiUtility.progressBar();
   }, []);
   useEffect(() => {
     document.querySelector("body").className = bodyClass;
@@ -42,4 +42,5 @@ const NathanLayout = ({
     </Fragment>
   );
 };
-export default NathanLayout;
+export default ShristiLayout;
+

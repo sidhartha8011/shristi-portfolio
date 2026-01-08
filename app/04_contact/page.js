@@ -1,11 +1,11 @@
 import ContactForm from "@/components/ContactForm";
 import FitParentTitle from "@/components/FitParentTitle";
 import Header from "@/layouts/Header";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 import { menus, rootElements } from "@/utility/data";
 const page = () => {
   return (
-    <NathanLayout
+    <ShristiLayout
       bodyClass="home-4 dark-scheme"
       rootElements={rootElements.home4}
     >
@@ -26,7 +26,7 @@ const page = () => {
         </section>
         <ContactForm />
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 export default page;

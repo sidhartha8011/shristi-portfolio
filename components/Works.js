@@ -4,22 +4,28 @@ const Works = ({ variant = "default", textColor = "light-text" }) => {
   const worksData = {
     default: [
       {
-        title: "Adidas",
+        title: "NEWSPACE R&T",
         image: "images/works/1.webp",
-        tag: "E-COMMERCE WEBSITE",
+        tag: "AEROSPACE & DEFENSE",
         year: "2024",
       },
       {
-        title: "WWF",
+        title: "BETTINGATOR",
         image: "images/works/2.webp",
-        tag: "CUSTOM WEBSITE DESIGN",
+        tag: "SPORTS ANALYTICS PLATFORM",
         year: "2023",
       },
       {
-        title: "Honda",
+        title: "BLOOMVEST",
         image: "images/works/3.webp",
-        tag: "FRONT-END DEVELOPMENT",
-        year: "2022",
+        tag: "FINTECH APP",
+        year: "2023",
+      },
+      {
+        title: "JIA ORGANIC",
+        image: "images/works/4.webp",
+        tag: "HOSPITALITY WEBSITE",
+        year: "FREELANCE",
       },
     ],
     variant2: [
@@ -92,18 +98,16 @@ const Works = ({ variant = "default", textColor = "light-text" }) => {
           {works.map((work, index) => (
             <div key={index} className="col-lg-4">
               <div
-                className={`hover relative overflow-hidden ${
-                  isVariant2 ? "" : "text-light"
-                }`}
+                className={`hover relative overflow-hidden ${isVariant2 ? "" : "text-light"
+                  }`}
               >
                 <Link
                   href={isVariant2 ? "03_work-single" : "work-single"}
                   className="overflow-hidden d-block relative"
                 >
                   <h2
-                    className={`fs-40 abs-centered z-index-1 hover-op-0 ${
-                      isVariant2 ? "text-white text-center" : ""
-                    }`}
+                    className={`fs-40 abs-centered z-index-1 hover-op-0 ${isVariant2 ? "text-white text-center" : ""
+                      }`}
                   >
                     {work.title}
                   </h2>

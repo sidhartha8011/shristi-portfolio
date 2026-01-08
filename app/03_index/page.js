@@ -3,16 +3,16 @@ import About from "@/components/About";
 import AvailableForWork from "@/components/AvailableForWork";
 import Blog from "@/components/Blog";
 import FitParentTitle from "@/components/FitParentTitle";
-import MarqueeNathan from "@/components/MarqueeNathan";
+import MarqueeShristi from "@/components/MarqueeShristi";
 import Services from "@/components/Services";
 import Works from "@/components/Works";
 import Header from "@/layouts/Header";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 import { menus, rootElements } from "@/utility/data";
 
 const page = () => {
   return (
-    <NathanLayout
+    <ShristiLayout
       bodyClass="home-3"
       rootElements={rootElements.home3}
       darkMode={false}
@@ -38,10 +38,10 @@ const page = () => {
         <About variant="variant2" />
         <Services variant="variant2" />
         <Works variant="variant2" />
-        <MarqueeNathan textColor="dark" variant="variant2" />
+        <MarqueeShristi textColor="dark" variant="variant2" />
         <Blog variant="variant2" tagClass="color-1" />
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 export default page;

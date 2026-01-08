@@ -6,7 +6,7 @@ import Experiences from "@/components/Experiences";
 import FitParentTitle from "@/components/FitParentTitle";
 import Testimonial from "@/components/Testimonial";
 import Header from "@/layouts/Header";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 import { menus, rootElements } from "@/utility/data";
 const page = () => {
   const skillsData = [
@@ -52,7 +52,7 @@ const page = () => {
     },
   ];
   return (
-    <NathanLayout
+    <ShristiLayout
       bodyClass="home-3"
       rootElements={rootElements.home3}
       darkMode={false}
@@ -83,7 +83,7 @@ const page = () => {
           </div>
         </section>
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 export default page;

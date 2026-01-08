@@ -1,5 +1,5 @@
 "use client";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 import Link from "next/link";
 import { useEffect } from "react";
 
@@ -101,7 +101,7 @@ const page = () => {
   }, []);
 
   return (
-    <NathanLayout noFooter={true} noScroll={true}>
+    <ShristiLayout noFooter={true} noScroll={true}>
       <div className="section-dark no-bottom no-top" id="content">
         <div id="top" />
         <section className="v-center section-anim">
@@ -150,7 +150,7 @@ const page = () => {
           Buy on <img src="demo/envato.png" alt="image" />
         </a>
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 

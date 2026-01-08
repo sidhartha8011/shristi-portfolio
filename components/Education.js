@@ -2,16 +2,11 @@ const Education = ({
   variant = 1,
   color = "color-1",
   educationData = [
-    { year: "2018", degree: "Master in Design", school: "New York University" },
+    { year: "2022", degree: "Master in Design for Interactive Media", school: "University of Reading" },
     {
-      year: "2014",
-      degree: "Bachelor of Arts",
-      school: "University of London",
-    },
-    {
-      year: "2011",
-      degree: "Artist of College",
-      school: "University of Sydney",
+      year: "2018",
+      degree: "Bachelor of Design",
+      school: "National Institute of Design",
     },
   ],
 }) => {

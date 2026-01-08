@@ -6,11 +6,11 @@ const About = ({ variant = "default", aboutTitle = "About Me" }) => {
   const content = {
     default: {
       title:
-        "Transforming your vision into a dynamic web experience through meticulously crafted designs, intuitive user interfaces, and robust functionality.",
+        "TRANSFORMING COMPLEX DATA INTO INTUITIVE INTERFACES THROUGH USER-CENTERED DESIGN, AEROSPACE PRECISION, AND VISUAL STORYTELLING.",
       paragraph1:
-        "Hi there! I'm Nathan, a web designer with a passion for creating exceptional digital experiences. With over 15 years in the industry, I have skills in designing websites that are not only visually appealing but also functional and user-friendly.",
+        "Hi there! I’m Shristi, a Design Engineer and UI/UX Specialist. With a background in Product Design and experience in the defense sector, I specialize in simplifying heavy cognitive loads into seamless operational flows. I don’t just make things look good; I make them work efficiently.",
       paragraph2:
-        "I specialize in crafting bespoke websites using the latest technologies and design trends, including HTML5, CSS3, JavaScript, and popular content management systems like WordPress, Joomla, and Shopify.",
+        "I specialize in high-stakes interface design and commercial platforms using tools like Figma, Adobe Photoshop, and Blender. My focus ranges from creating NATO-based symbology for UAVs to designing engaging fintech and hospitality platforms.",
     },
     variant2: {
       title: (

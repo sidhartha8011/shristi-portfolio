@@ -1,20 +1,20 @@
 import { About5 } from "@/components/About";
 import FitParentTitle from "@/components/FitParentTitle";
-import { MarqueeNathan3 } from "@/components/MarqueeNathan";
+import { MarqueeShristi3 } from "@/components/MarqueeShristi";
 import ServiceSlider2 from "@/components/ServiceSlider2";
 import { TestimonialSlider2 } from "@/components/TestimonialSlider";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 
 const page = () => {
   return (
-    <NathanLayout bodyClass="home-8 dark-scheme" darkMode={true}>
+    <ShristiLayout bodyClass="home-8 dark-scheme" darkMode={true}>
       <div className="section-dark no-bottom no-top" id="content">
         <div id="top" />
         <section className="text-light jarallax relative pt-0">
           <div className="text-fit-wrapper">
             <FitParentTitle title="Romano" />
           </div>
-          <MarqueeNathan3 />
+          <MarqueeShristi3 />
           <img src="08_images/bg-1.jpg" className="jarallax-img" alt="image" />
           <div className="de-gradient-edge-bottom dark" />
           <div className="container relative z-2">
@@ -394,7 +394,7 @@ const page = () => {
           </div>
         </section>
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 export default page;

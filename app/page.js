@@ -2,11 +2,11 @@ import About from "@/components/About";
 import AvailableForWork from "@/components/AvailableForWork";
 import Blog from "@/components/Blog";
 import FitParentTitle from "@/components/FitParentTitle";
-import MarqueeNathan from "@/components/MarqueeNathan";
+import MarqueeShristi from "@/components/MarqueeShristi";
 import Services from "@/components/Services";
 import Works from "@/components/Works";
 import Header from "@/layouts/Header";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 
 const page = () => {
   const pageStyles = {
@@ -16,12 +16,12 @@ const page = () => {
     "--secondary-color-rgb": "255, 255, 255",
   };
   return (
-    <NathanLayout rootElements={pageStyles}>
+    <ShristiLayout rootElements={pageStyles}>
       <div className="section-dark no-bottom no-top" id="content">
         <div id="top" />
         <section className="no-top">
           <div className="text-fit-wrapper">
-            <FitParentTitle title={"NATHAN"} />
+            <FitParentTitle title={"SHRISTI"} />
             <Header activePage="1" />
           </div>
           <div className="spacer-double" />
@@ -30,10 +30,10 @@ const page = () => {
         <About />
         <Services />
         <Works />
-        <MarqueeNathan />
+        <MarqueeShristi />
         <Blog />
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 export default page;

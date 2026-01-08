@@ -2,11 +2,11 @@ import { About4 } from "@/components/About";
 import Breadcrumb from "@/components/Breadcrumb";
 import { Works3 } from "@/components/Works";
 import Header from "@/layouts/Header";
-import NathanLayout from "@/layouts/NathanLayout";
+import ShristiLayout from "@/layouts/ShristiLayout";
 import { menus } from "@/utility/data";
 const page = () => {
   return (
-    <NathanLayout bodyClass="home-7" footerShape={true}>
+    <ShristiLayout bodyClass="home-7" footerShape={true}>
       <div className="section-dark no-bottom no-top" id="content">
         <div id="top" />
         <section className="p-4">
@@ -60,7 +60,7 @@ const page = () => {
         </section>
         <Works3 url="07_work-single" />
       </div>
-    </NathanLayout>
+    </ShristiLayout>
   );
 };
 export default page;
