@@ -50,7 +50,7 @@ const Page = () => {
         <div id="top" />
         <section className="no-top">
           <div className="text-fit-wrapper">
-            <FitParentTitle title="My Blog" innitialFontSize={435} />
+            <FitParentTitle title="My Blog" innitialFontSize={280} />
             <Header activePage="5" />
           </div>
         </section>

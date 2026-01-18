@@ -9,7 +9,7 @@ const AvailableForWork = ({ variant = "default" }) => {
       subtitle: "AVAILABLE FOR FREELANCE & FULL-TIME",
       title: "A UI/UX DESIGNER FROM BANGALORE",
       description:
-        "My journey into design started with a Bachelor of Visual Arts, leading me to craft mission-critical interfaces for aerospace and intuitive digital experiences for global brands.",
+        "Results-driven UI/UX Designer proficient in translating complex ideas into intuitive designs using Figma, Photoshop, and Sketchbook. From aerospace interfaces to fintech platforms.",
       aboutLink: "/about",
       imageSrc: "images/misc/1.webp",
       counterColor: "color",

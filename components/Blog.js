@@ -29,10 +29,10 @@ const Blog = ({ tagClass = "text-white" }) => {
     {
       id: 4,
       image: "images/blog/4.webp",
-      category: "JIA RESORT PROJECT",
+      category: "NEUROLING PROJECT",
       date: "18 Mar 2024",
       title:
-        "Eco-Conscious Digital Design: Using Earthy Palettes",
+        "Simplifying Neuroscience: Designing Health-Focused Digital Presence",
       link: "blog-single",
     },
   ];

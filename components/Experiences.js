@@ -3,19 +3,14 @@ const Experiences = ({
   color = "color-1",
   experiencesData = [
     {
-      period: "2023 – Present",
-      title: "Design Engineer",
-      company: "NewSpace R&T",
+      period: "Oct 2023 – Present",
+      title: "Design Engineer 1",
+      company: "Newspace Research & Technology",
     },
     {
-      period: "2021 - 2023",
-      title: "Product Designer",
-      company: "Freelance (Fintech & Hospitality)",
-    },
-    {
-      period: "2019 - 2021",
+      period: "May 2023 - Jul 2023",
       title: "UI/UX Designer",
-      company: "Tech Solutions Inc",
+      company: "Beanpole LLP",
     },
   ],
 }) => {

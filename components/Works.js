@@ -7,25 +7,29 @@ const Works = ({ variant = "default", textColor = "light-text" }) => {
         title: "NEWSPACE R&T",
         image: "images/works/1.webp",
         tag: "AEROSPACE & DEFENSE",
-        year: "2024",
+        year: "2023-PRESENT",
+        link: "/projects/newspace",
       },
       {
         title: "BETTINGATOR",
         image: "images/works/2.webp",
-        tag: "SPORTS ANALYTICS PLATFORM",
-        year: "2023",
+        tag: "SPORTS BETTING INSIGHTS",
+        year: "FREELANCE",
+        link: "/work-single",
       },
       {
         title: "BLOOMVEST",
         image: "images/works/3.webp",
-        tag: "FINTECH APP",
-        year: "2023",
+        tag: "FINANCIAL EDUCATION PLATFORM",
+        year: "FREELANCE",
+        link: "/work-single",
       },
       {
-        title: "JIA ORGANIC",
+        title: "NEUROLING",
         image: "images/works/4.webp",
-        tag: "HOSPITALITY WEBSITE",
+        tag: "HEALTHCARE & NEUROSCIENCE",
         year: "FREELANCE",
+        link: "/work-single",
       },
     ],
     variant2: [
@@ -102,7 +106,7 @@ const Works = ({ variant = "default", textColor = "light-text" }) => {
                   }`}
               >
                 <Link
-                  href={isVariant2 ? "03_work-single" : "work-single"}
+                  href={isVariant2 ? "03_work-single" : (work.link || "work-single")}
                   className="overflow-hidden d-block relative"
                 >
                   <h2

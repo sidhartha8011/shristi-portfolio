@@ -4,8 +4,8 @@ const CounterSection = ({ color = "color" }) => {
   const counterData = [
     { end: 4500, text: "Hours of Design" },
     { end: 15, text: "Projects Delivered" },
-    { end: 30, text: "Efficiency Increased", suffix: "%" },
-    { end: 20, text: "Operational Boost", suffix: "%" },
+    { end: 30, text: "Task Completion Faster", suffix: "%" },
+    { end: 15, text: "Dev Time Reduced", suffix: "%" },
   ];
 
   return (

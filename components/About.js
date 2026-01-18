@@ -6,11 +6,11 @@ const About = ({ variant = "default", aboutTitle = "About Me" }) => {
   const content = {
     default: {
       title:
-        "TRANSFORMING COMPLEX DATA INTO INTUITIVE INTERFACES THROUGH USER-CENTERED DESIGN, AEROSPACE PRECISION, AND VISUAL STORYTELLING.",
+        "TRANSLATING COMPLEX IDEAS INTO INTUITIVE DESIGNS THROUGH USER-CENTERED APPROACH, AGILE COLLABORATION, AND DATA-DRIVEN SOLUTIONS.",
       paragraph1:
-        "Hi there! I’m Shristi, a Design Engineer and UI/UX Specialist. With a background in Product Design and experience in the defense sector, I specialize in simplifying heavy cognitive loads into seamless operational flows. I don’t just make things look good; I make them work efficiently.",
+        "Hi there! I'm Shristi, a UI/UX Designer passionate about delivering seamless, user-centered digital experiences. Proficient in Figma, Photoshop, and Sketchbook, I collaborate in agile environments to drive innovative design solutions.",
       paragraph2:
-        "I specialize in high-stakes interface design and commercial platforms using tools like Figma, Adobe Photoshop, and Blender. My focus ranges from creating NATO-based symbology for UAVs to designing engaging fintech and hospitality platforms.",
+        "Adept in user research, wireframing, prototyping, and usability testing to create data-driven designs. From NATO-based symbology for GCS applications to fintech and healthcare platforms, I reduce cognitive load and enhance user satisfaction.",
     },
     variant2: {
       title: (

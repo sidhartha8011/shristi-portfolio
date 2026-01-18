@@ -8,7 +8,7 @@ const page = () => {
         <div id="top" />
         <section className="no-top">
           <div className="text-fit-wrapper">
-            <FitParentTitle title={"UNIQLO"} innitialFontSize={498.2} />
+            <FitParentTitle title={"UNIQLO"} innitialFontSize={300} />
             <Header activePage="works" />
           </div>
         </section>
